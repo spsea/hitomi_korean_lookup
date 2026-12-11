@@ -1,0 +1,5 @@
+name: "hitomi_korean_lookup"
+title: "Find a work's Korean edition on Hitomi"
+description: "Given a manga or doujinshi title and author, search Hitomi for its Korean edition and return only the confirmed detail-page URL, null, or search_unavailable."
+category: "Work and knowledge"
+include_in_prompt: true
